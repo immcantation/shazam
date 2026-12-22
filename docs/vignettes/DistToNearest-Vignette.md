@@ -39,7 +39,7 @@ db %>% count(sample_id)
 ```
 
 ```
-## # A tibble: 2 x 2
+## # A tibble: 2 × 2
 ##   sample_id     n
 ##   <chr>     <int>
 ## 1 +7d         253
@@ -425,7 +425,7 @@ top_10_sizes
 ```
 
 ```
-## # A tibble: 10 x 1
+## # A tibble: 10 × 1
 ##     SIZE
 ##    <int>
 ##  1    89
